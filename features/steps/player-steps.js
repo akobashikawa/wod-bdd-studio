@@ -1,20 +1,15 @@
 import { Given, When, Then } from '@cucumber/cucumber';
 import assert from 'assert';
+import missions from '../../lib/missions.js';
+import player from '../../lib/player.js';
 
 // Given steps
 Given('the player is on mission {string}', function(missionName) {
   console.log(`Player is on mission: ${missionName}`);
   // Implementation: Set current mission for the player
-  this.missions = {
-    'Introduce yourself to the master': {
-        requiredPresentation: 'Hello, Master',
-    },
-  };
-  this.player = {
-    name: "Hero",
-    mission: this.missions[missionName],
-    isMissionComplete: false,
-  };
+  this.missions = missions;
+  this.player = player;
+  player.setMission(this.missions[missionName]);
   console.log(this.player);
 });
 
