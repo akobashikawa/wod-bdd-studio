@@ -17,9 +17,7 @@ Given('the player is on mission {string}', function(missionName) {
 When('the player present theirself to the master', function() {
   console.log('Player presents themselves to the master');
   // Implementation: Execute the presentation action
-  const presentation = 'Hello, Master';
-  const presentationSuccess = (presentation === this.player.mission.requiredPresentation);
-  this.player.isMissionComplete = presentationSuccess;
+  this.player.presentToMaster('Hello, Master');
 });
 
 /*
