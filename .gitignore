@@ -1,0 +1,37 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+
+# Test artifacts
+coverage/
+*.lcov
+*.lcov.info
+
+# Cucumber reports
+cucumber-reports/
+*.json
+
+# Logs
+logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
